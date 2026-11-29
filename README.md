@@ -70,7 +70,7 @@ Fuerte en **Java**. También trabajo con **JavaScript/TypeScript**, **Python**, 
 
 Cursos de programación con agentes de IA y fuerte interés en sistemas multi-agente y flujos agentic. Me desenvuelvo bien orquestando agentes (especificaciones, herramientas y validación) para entregar software en producción de forma fiable.
 
-Busco unas **prácticas Erasmus+** en la UE — 2027.
+Busco unas **prácticas Erasmus+** en la UE — 2027
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ivanmarrtin27&label=Vistas%20del%20perfil&color=3fb950&style=flat" alt="Vistas del perfil" />
