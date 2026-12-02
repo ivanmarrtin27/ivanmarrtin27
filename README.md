@@ -28,13 +28,6 @@ Construyo backends, apps móviles y productos fullstack. Formación en desarroll
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=false&border=2EA043&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
-
-<br/><br/>
-
-
-<br/><br/>
-
 <!-- Pac-Man contribution graph (generado por GitHub Action → rama output) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ivanmarrtin27/ivanmarrtin27/output/pacman-contribution-graph-dark.svg" />
