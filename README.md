@@ -4,17 +4,17 @@
 
 <h1 style="margin: 8px 0 4px; font-size: 1.75em; font-weight: 700; letter-spacing: -0.02em; color: #E6EDF3;">Iván Martín · Almería 🇪🇸</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=520&height=32&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=520&height=32&lines=Construyo+y+publico;DAM+%C2%B7+Fullstack" alt="Typing roles" />
 
 <p style="margin: 6px 0 12px; font-size: 0.95em; color: #8B949E;">Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
 
-<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Stack</h3>
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Tecnologías</h3>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare&perline=8" alt="Stack principal" width="520" />
 </a>
 
-<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Conectemos</h3>
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Contacto</h3>
 
 <a href="https://github.com/ivanmarrtin27"><img height="32" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
@@ -24,7 +24,7 @@
 &nbsp;
 <a href="mailto:ivanmarrtin2703@gmail.com"><img height="32" src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Stats</h3>
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Actividad</h3>
 
 <table align="center">
   <tr>
@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Proyectos</h3>
+<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Trabajo</h3>
 
 </div>
 
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Sobre mí</h3>
+<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Quién soy</h3>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 Soy de <strong>Almería</strong> y estudio <strong>DAM</strong>. Apasionado por el aprendizaje continuo y la mejora constante en el desarrollo de software. Busco siempre nuevos retos que me permitan aportar valor y crecer profesionalmente cada día.
