@@ -3,12 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
 # Iván Martín · Almería 🇪🇸
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=560&height=75&lines=DAM+%C2%B7+Desarrollo+Multiplataforma;Productos+fullstack+en+producci%C3%B3n;Erasmus%2B+2027+%C2%B7+pr%C3%A1cticas+UE;Agentes+IA+%C2%B7+flujos+agentic" alt="Typing roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=420&height=40&lines=DAM+%C2%B7+Almer%C3%ADa+%F0%9F%87%AA%F0%9F%87%B8;Builder+%C2%B7+Agentes+de+IA" alt="Typing roles" />
 
 <br/>
 
-Construyo backends, apps y productos fullstack **ya publicados**.  
-Busco prácticas **Erasmus+** en la UE — 2027.
+Productos fullstack en producción · prácticas Erasmus+ 2027.
 
 <br/>
 
@@ -34,16 +33,11 @@ Busco prácticas **Erasmus+** en la UE — 2027.
 
 ### 📊 Stats
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
-    </td>
-    <td valign="middle">
-      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6&card_width=320&cache_seconds=1800" alt="Lenguajes más usados" />
-    </td>
-  </tr>
-</table>
+<img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=donut&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6&cache_seconds=1800&t=20260309" alt="Lenguajes más usados" />
 
 </div>
 
@@ -65,8 +59,6 @@ Busco prácticas **Erasmus+** en la UE — 2027.
 | **[Melodix](https://github.com/ivanmarrtin27/Melodix-v1)** | Reproductor / PWA musical con API y build Android | JS · FastAPI · Capacitor |
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=400&height=28&lines=Productos+reales+%C2%B7+demos+vivas" alt="Typing proyectos" />
 
 <br/>
 
