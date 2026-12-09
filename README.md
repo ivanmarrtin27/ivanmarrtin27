@@ -1,23 +1,18 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
-# Iván Martín · Almería 🇪🇸
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=420&height=40&lines=DAM+%C2%B7+Almer%C3%ADa+%F0%9F%87%AA%F0%9F%87%B8;Builder+%C2%B7+Agentes+de+IA" alt="Typing roles" />
+<h1>Iván Martín · Almería 🇪🇸</h1>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=460&height=50&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
 
-Productos fullstack en producción · prácticas Erasmus+ 2027.
-
-<br/>
+<p>Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
 
 ### 💻 Stack
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare" alt="Stack principal" />
 </a>
-
-<br/>
 
 ### 🔗 Conectemos
 
@@ -29,15 +24,13 @@ Productos fullstack en producción · prácticas Erasmus+ 2027.
 &nbsp;
 <a href="mailto:ivanmarrtin2703@gmail.com"><img src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/>
-
 ### 📊 Stats
 
 <img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=donut&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6&cache_seconds=1800&t=20260309" alt="Lenguajes más usados" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&cache_seconds=1800" alt="Lenguajes más usados" />
 
 </div>
 
@@ -59,8 +52,6 @@ Productos fullstack en producción · prácticas Erasmus+ 2027.
 | **[Melodix](https://github.com/ivanmarrtin27/Melodix-v1)** | Reproductor / PWA musical con API y build Android | JS · FastAPI · Capacitor |
 
 <div align="center">
-
-<br/>
 
 ---
 
