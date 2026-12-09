@@ -58,7 +58,7 @@
 
 <div align="center">
 
-<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">👋 About me</h3>
+<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">👤 About me</h3>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 I'm from <strong>Almería</strong> and I study <strong>DAM</strong>. Passionate about continuous learning and constant improvement in software development. I always look for new challenges that allow me to add value and grow professionally every day.
