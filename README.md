@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
-
 # Iván Martín · Almería 🇪🇸
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=560&height=75&lines=DAM+%C2%B7+Desarrollo+Multiplataforma;Productos+fullstack+en+producci%C3%B3n;Erasmus%2B+2027+%C2%B7+pr%C3%A1cticas+UE;Agentes+IA+%C2%B7+flujos+agentic" alt="Typing roles" />
