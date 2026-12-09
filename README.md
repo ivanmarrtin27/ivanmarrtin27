@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=520&height=32&lines=Construyo+y+publico;DAM+%C2%B7+Fullstack" alt="Typing roles" />
 
-<p style="margin: 6px 0 12px; font-size: 0.95em; color: #8B949E;">Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
+<p style="margin: 6px auto 12px; max-width: 640px; font-size: 0.88em; line-height: 1.45; color: #8B949E;">Fullstack &amp; Cross-Platform Developer | Shipping Web &amp; Mobile Apps to Production | Erasmus+ Internship 2027</p>
 
 <h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Tecnologías</h3>
 
