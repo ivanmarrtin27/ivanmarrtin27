@@ -1,38 +1,50 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=180&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
 
-<h1>Iván Martín · Almería 🇪🇸</h1>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=460&height=50&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
+<h1 style="font-size: 2.4em;">Iván Martín · Almería 🇪🇸</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=640&height=56&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
+
+<br/>
 
 <p>Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
+
+<br/>
 
 ### 💻 Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare" alt="Stack principal" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare&perline=8" alt="Stack principal" width="560" />
 </a>
-
-### 🔗 Conectemos
-
-<a href="https://github.com/ivanmarrtin27"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/iv%C3%A1n-mart%C3%ADn-molina"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://ivanmarrtin27.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
-&nbsp;
-<a href="mailto:ivanmarrtin2703@gmail.com"><img src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-### 📊 Stats
-
-<img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
 
 <br/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&cache_seconds=1800" alt="Lenguajes más usados" />
+### 🔗 Conectemos
+
+<a href="https://github.com/ivanmarrtin27"><img height="36" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/iv%C3%A1n-mart%C3%ADn-molina"><img height="36" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://ivanmarrtin27.github.io/Portfolio/"><img height="36" src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
+&nbsp;
+<a href="mailto:ivanmarrtin2703@gmail.com"><img height="36" src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/>
+
+### 📊 Stats
+
+<img height="195" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
+
+<br/><br/>
+
+<img height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&cache_seconds=1800&card_width=420" alt="Lenguajes más usados" />
 
 </div>
+
+<br/>
 
 ---
 
@@ -51,6 +63,8 @@
 | **[Quedada](https://github.com/ivanmarrtin27/Quedada)** | App móvil para quedar y jugar con amigos | TypeScript · Expo · React Native |
 | **[Melodix](https://github.com/ivanmarrtin27/Melodix-v1)** | Reproductor / PWA musical con API y build Android | JS · FastAPI · Capacitor |
 
+<br/>
+
 <div align="center">
 
 ---
@@ -61,10 +75,12 @@ DAM con foco en **entregar**: productos reales en Cloudflare, Vercel y Supabase.
 Base sólida en **Java**; también JS/TS, Python, MySQL y React.  
 Exploro agentes de IA y flujos agentic orientados a producción.
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=ivanmarrtin27&label=Vistas%20del%20perfil&color=3fb950&style=flat" alt="Vistas del perfil" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=90&section=footer" alt="Footer wave" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=120&section=footer" alt="Footer wave" width="100%" />
 
 </div>
