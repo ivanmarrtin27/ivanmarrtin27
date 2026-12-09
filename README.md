@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=120&section=header" alt="Header wave" width="100%" />
 
-<h1 style="margin: 8px 0 4px; font-size: 1.75em; font-weight: 700; letter-spacing: -0.02em; color: #E6EDF3;">Iván Martín · Almería 🇪🇸</h1>
+<h1 style="margin: 8px 0 4px; font-size: 1.75em; font-weight: 700; letter-spacing: -0.02em; color: #E6EDF3;">Iván Martín Molina · Almería 🇪🇸</h1>
 
 <p style="margin: 6px auto 12px; max-width: 640px; font-size: 0.88em; line-height: 1.45; color: #8B949E;">Fullstack &amp; Cross-Platform Developer | Shipping Web &amp; Mobile Apps to Production | Erasmus+ Internship 2027</p>
 
