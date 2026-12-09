@@ -63,11 +63,11 @@
 <h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Sobre mí</h3>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
-Soy de <strong>Almería</strong> y estudio <strong>DAM</strong>. Me defino por construir productos que la gente abre y usa, no por demos que se quedan en el repo.
+Soy de <strong>Almería</strong> y estudio <strong>DAM</strong>. Me defino como una persona que le gusta crecer en su sector y ser mejor cada día.
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
-Hoy tengo apps fullstack en producción en Cloudflare, Vercel y Supabase: finanzas personales, cartas digitales por QR y analytics de fútbol. Me gusta cerrar el ciclo completo, de la idea al backend, al frontend y al despliegue.
+Hoy tengo apps fullstack Cloudflare, Vercel y Supabase: finanzas personales, cartas QR para la hostelería, Análisis de fútbol. Me gusta ejecutar mis ideas a producción.
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
@@ -75,7 +75,7 @@ Mi base es <strong>Java</strong>, y me muevo con soltura en JS/TS, Python, MySQL
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 18px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
-En <strong>2027</strong> busco prácticas <strong>Erasmus+</strong> fuera de España. Quiero aprender en otro entorno, aportar lo que ya sé y volver con más criterio.
+En <strong>2027</strong> busco prácticas <strong>Erasmus+</strong>. Quiero aprender en otro entorno, aportar lo que ya sé y volver con más criterio.
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=ivanmarrtin27&label=Vistas%20del%20perfil&color=3fb950&style=flat" alt="Vistas del perfil" />
