@@ -63,7 +63,7 @@
 <h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Sobre mí</h3>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
-Soy de <strong>Almería</strong> y estudio <strong>DAM</strong>. Me defino como una persona que le gusta crecer en su sector y ser mejor cada día.
+Soy de <strong>Almería</strong> y estudio <strong>DAM</strong>. Apasionado por el aprendizaje continuo y la mejora constante en el desarrollo de software. Busco siempre nuevos retos que me permitan aportar valor y crecer profesionalmente cada día.
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
@@ -71,7 +71,7 @@ Hoy tengo apps fullstack Cloudflare, Vercel y Supabase: finanzas personales, car
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
-Mi base es <strong>Java</strong>, y me muevo con soltura en JS/TS, Python, MySQL y React. Ahora estoy metiendo más foco en <strong>agentes de IA</strong> y orquestación, porque quiero flujos agentic con sentido en producción, no solo prompts sueltos.
+Desarrollador Fullstack orientado al crecimiento continuo y a la ejecución de producto. Experiencia demostrable llevando aplicaciones reales a producción (finanzas, hostelería, analítica deportiva) con arquitecturas modernas basadas en Vercel, Cloudflare y Supabase.
 </p>
 
 <p style="max-width: 42rem; margin: 0 auto 18px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
