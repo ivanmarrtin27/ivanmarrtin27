@@ -2,19 +2,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
 
-<h1 style="font-size: 2.2em;">Iván Martín · Almería 🇪🇸</h1>
+<h1 style="margin: 8px 0 4px; font-size: 1.75em; font-weight: 700; letter-spacing: -0.02em; color: #E6EDF3;">Iván Martín · Almería 🇪🇸</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=640&height=48&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=520&height=32&lines=DAM+%C2%B7+Multiplataforma;Agentes+%C2%B7+Producci%C3%B3n" alt="Typing roles" />
 
-<p>Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
+<p style="margin: 6px 0 12px; font-size: 0.95em; color: #8B949E;">Productos fullstack en producción · prácticas Erasmus+ 2027.</p>
 
-### 💻 Stack
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Stack</h3>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare&perline=8" alt="Stack principal" width="520" />
 </a>
 
-### 🔗 Conectemos
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Conectemos</h3>
 
 <a href="https://github.com/ivanmarrtin27"><img height="32" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
@@ -24,7 +24,7 @@
 &nbsp;
 <a href="mailto:ivanmarrtin2703@gmail.com"><img height="32" src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-### 📊 Stats
+<h3 style="margin: 18px 0 8px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Stats</h3>
 
 <table align="center">
   <tr>
@@ -43,7 +43,7 @@
 
 <div align="center">
 
-### 🚀 Proyectos
+<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Proyectos</h3>
 
 </div>
 
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-### 👋 Sobre mí
+<h3 style="margin: 8px 0 12px; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">Sobre mí</h3>
 
 Soy de **Almería**. Estudio **DAM** y lo que más me engancha es construir cosas que la gente pueda usar de verdad, no demos que se quedan en el repo.
 
