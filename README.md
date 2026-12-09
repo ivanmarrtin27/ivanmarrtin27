@@ -11,7 +11,7 @@
 <h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Tecnologías</h3>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare&perline=8" alt="Stack principal" width="520" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,nodejs,kotlin,supabase&perline=8" alt="Stack principal" width="520" />
 </a>
 
 <h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">🔗 Contacto</h3>
