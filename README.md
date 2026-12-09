@@ -1,20 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=120&section=header&text=DAM%20Builder&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Almer%C3%ADa%20%F0%9F%87%AA%F0%9F%87%B8%20%C2%B7%20Fullstack&descAlignY=60&descSize=15" alt="Banner DAM Builder" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=140&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" alt="Banner wave" width="100%" />
 
-# Iván Martín
+# Iván Martín · Almería 🇪🇸
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=520&height=70&lines=Estudiante+DAM+%C2%B7+Almer%C3%ADa+%F0%9F%87%AA%F0%9F%87%B8;Fullstack+en+producci%C3%B3n;Erasmus%2B+2027+%C2%B7+agentes+IA" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=560&height=75&lines=DAM+%C2%B7+Desarrollo+Multiplataforma;Productos+fullstack+en+producci%C3%B3n;Erasmus%2B+2027+%C2%B7+pr%C3%A1cticas+UE;Agentes+IA+%C2%B7+flujos+agentic" alt="Typing roles" />
 
 <br/>
 
-Estudiante de **DAM** (Desarrollo de Aplicaciones Multiplataforma).  
-Construyo backends, apps y productos fullstack publicados.  
+Construyo backends, apps y productos fullstack **ya publicados**.  
 Busco prácticas **Erasmus+** en la UE — 2027.
 
 <br/>
 
-### Stack
+### 💻 Stack
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,git,cloudflare" alt="Stack principal" />
@@ -22,7 +21,7 @@ Busco prácticas **Erasmus+** en la UE — 2027.
 
 <br/>
 
-### Conectemos
+### 🔗 Conectemos
 
 <a href="https://github.com/ivanmarrtin27"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
@@ -34,43 +33,49 @@ Busco prácticas **Erasmus+** en la UE — 2027.
 
 <br/>
 
-### Stats
+### 📊 Stats
 
 <img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
 &nbsp;
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6" alt="Lenguajes más usados" />
 
-<br/>
+</div>
 
-### Proyectos
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=1000&color=3FB950&center=true&vCenter=true&width=420&height=30&lines=Productos+reales+en+producci%C3%B3n" alt="Typing proyectos" />
+<div align="center">
+
+### 🚀 Proyectos
 
 </div>
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| **[Houdini Analytics](https://github.com/ivanmarrtin27/Houdini-Analytics-v1.1)** | Predicciones de fútbol (Poisson): partidos, tips, auth y Premium · [Demo](https://houdini-analytics.pages.dev) | JS · Cloudflare · D1 · PWA |
-| **[ControlaTusFinanzas](https://github.com/ivanmarrtin27/ControlaTusFinanzas)** | Finanzas personales: cuentas, presupuestos, informes y backup · [Demo](https://controlatusfinanzas.vercel.app) | React · TypeScript · Supabase |
-| **[Gestor Cartas QR](https://github.com/ivanmarrtin27/Gestor-Cartas-QR)** | Cartas digitales multi-tenant por QR · [Demo](https://mi-carta.pages.dev/?bar=lo-gueno) | Cloudflare Pages · D1 · JS |
-| **[Portfolio](https://github.com/ivanmarrtin27/Portfolio)** | Portfolio DAM con panel admin · [Demo](https://ivanmarrtin27.github.io/Portfolio/) | JS · Cloudflare Pages |
+| **[Houdini Analytics](https://github.com/ivanmarrtin27/Houdini-Analytics-v1.1)** · [Demo](https://houdini-analytics.pages.dev) | Predicciones de fútbol (Poisson): partidos, tips, auth y Premium | JS · Cloudflare · D1 · PWA |
+| **[ControlaTusFinanzas](https://github.com/ivanmarrtin27/ControlaTusFinanzas)** · [Demo](https://controlatusfinanzas.vercel.app) | Finanzas personales: cuentas, presupuestos, informes y backup | React · TypeScript · Supabase |
+| **[Gestor Cartas QR](https://github.com/ivanmarrtin27/Gestor-Cartas-QR)** · [Demo](https://mi-carta.pages.dev/?bar=lo-gueno) | Cartas digitales multi-tenant por QR | Cloudflare Pages · D1 · JS |
+| **[Portfolio](https://github.com/ivanmarrtin27/Portfolio)** · [Demo](https://ivanmarrtin27.github.io/Portfolio/) | Portfolio DAM con panel de administración | JS · Cloudflare Pages |
 | **[Quedada](https://github.com/ivanmarrtin27/Quedada)** | App móvil para quedar y jugar con amigos | TypeScript · Expo · React Native |
-| **[Melodix](https://github.com/ivanmarrtin27/Melodix-v1)** | Reproductor / PWA musical con API y empaquetado Android | JS · FastAPI · Capacitor |
+| **[Melodix](https://github.com/ivanmarrtin27/Melodix-v1)** | Reproductor / PWA musical con API y build Android | JS · FastAPI · Capacitor |
 
 <div align="center">
 
-### Sobre mí
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=1200&color=3FB950&center=true&vCenter=true&width=400&height=28&lines=Productos+reales+%C2%B7+demos+vivas" alt="Typing proyectos" />
 
-Formación DAM con productos reales en producción (Cloudflare, Vercel, Supabase).  
-Base sólida en **Java**; también JavaScript/TypeScript, Python, MySQL y React.
+<br/>
 
-Interés en agentes de IA y flujos agentic orientados a producción:  
-especificaciones, herramientas y validación para entregar software fiable.
+---
+
+### 👋 Sobre mí
+
+DAM con foco en **entregar**: productos reales en Cloudflare, Vercel y Supabase.  
+Base sólida en **Java**; también JS/TS, Python, MySQL y React.  
+Exploro agentes de IA y flujos agentic orientados a producción.
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=ivanmarrtin27&label=Vistas%20del%20perfil&color=3fb950&style=flat" alt="Vistas del perfil" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=80&section=footer" alt="Footer wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=90&section=footer" alt="Footer wave" width="100%" />
 
 </div>
