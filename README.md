@@ -41,7 +41,7 @@
 
 <div align="center">
 
-<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">🚀 Work</h3>
+<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💼 Work</h3>
 
 </div>
 
