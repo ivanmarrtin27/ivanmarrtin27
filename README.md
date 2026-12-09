@@ -35,9 +35,16 @@ Busco prácticas **Erasmus+** en la UE — 2027.
 
 ### 📊 Stats
 
-<img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6" alt="Lenguajes más usados" />
+<table>
+  <tr>
+    <td valign="middle">
+      <img height="165" src="https://streak-stats.demolab.com?user=ivanmarrtin27&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=2EA043&currStreakNum=3FB950&sideNums=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&dates=8B949E&locale=es" alt="Racha de contribuciones" />
+    </td>
+    <td valign="middle">
+      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanmarrtin27&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6&card_width=320&cache_seconds=1800" alt="Lenguajes más usados" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
