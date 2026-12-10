@@ -4,7 +4,7 @@
 
 <!-- One-line tagline SVG: letter wave on GitHub (SMIL). Base opacity=1 so text stays readable without animation. -->
 <p align="center" style="margin: -28px auto 8px;">
-  <img src="./tagline.svg" alt="Building &amp; shipping web &amp; mobile apps · Erasmus+ Internship · 2027" width="920" height="50" />
+  <img src="./tagline.svg" alt="Building &amp; shipping web &amp; mobile apps " width="920" height="50" />
 </p>
 
 <h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
