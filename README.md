@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=120&section=header" alt="Header wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3FB950&height=120&section=header" alt="Header wave" width="120%" />
 
 <h1 style="margin: 8px 0 4px; font-size: 1.75em; font-weight: 700; letter-spacing: -0.02em; color: #E6EDF3;">Iván Martín Molina · Almería 🇪🇸</h1>
 
