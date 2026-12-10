@@ -1,10 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=220&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=38" alt="Iván Martín Molina" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<p align="center" style="margin: 10px auto 14px; max-width: 640px; font-size: 1.2em; line-height: 1.5; font-weight: 500; letter-spacing: 0.04em; color: #C9D1D9;">Building &amp; shipping web and mobile apps · Erasmus+ Internship 2027</p>
+<!-- HTML tagline: always readable (preview + GitHub). SVG accent animates on GitHub; never replaces the copy. -->
+<p align="center" style="margin: 12px auto 0; max-width: 780px; font-size: 1.65em; line-height: 1.25; font-weight: 700; letter-spacing: 0.02em; color: #E6EDF3;">
+  Building &amp; shipping
+  <span style="color: #3FB950;">web</span>
+  &amp;
+  <span style="color: #3FB950;">mobile</span>
+  apps
+</p>
+<p align="center" style="margin: 8px auto 0; font-size: 0.72em; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #8B949E;">
+  Erasmus+ Internship · 2027
+</p>
+<p align="center" style="margin: 2px auto 16px;">
+  <img src="./tagline.svg" alt="" width="420" height="18" />
+</p>
 
-<h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
+<h3 style="display: inline-block; margin: 10px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,nodejs,kotlin,supabase&perline=9" alt="Main stack" width="560" />
