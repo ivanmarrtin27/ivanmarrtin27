@@ -2,26 +2,27 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<h2 align="center" style="margin: 4px auto 0;">
-  <span style="display: inline-block; max-width: 880px; font-size: 2.45em; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em; color: #E6EDF3; padding: 0 2px 12px; border-bottom: 3px solid #3FB950;">
+<!-- HTML tagline: large type + text-width accent (no orphan bar). Always readable in preview + GitHub. -->
+<h2 align="center" style="margin: -28px auto 0;">
+  <span style="display: inline-block; max-width: 880px; font-size: 2.45em; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em; color: #E6EDF3; padding: 0 2px 8px; border-bottom: 3px solid #3FB950;">
     Building &amp; shipping
     <span style="color: #3FB950;">web</span>
     &amp;
     <span style="color: #3FB950;">mobile</span>
     apps
   </span>
-</p>
-<p align="center" style="margin: 14px auto 18px; font-size: 0.9em; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8B949E;">
+</h2>
+<p align="center" style="margin: 8px auto 8px; font-size: 0.9em; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8B949E;">
   Erasmus+ Internship · 2027
 </p>
 
-<h3 style="display: inline-block; margin: 10px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
+<h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,mysql,nodejs,kotlin,supabase&perline=9" alt="Main stack" width="560" />
 </a>
 
-<h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">🔗 Contact</h3>
+<h3 style="display: inline-block; margin: 10px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">🔗 Contact</h3>
 
 <a href="https://github.com/ivanmarrtin27"><img height="32" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 &nbsp;
@@ -31,7 +32,7 @@
 &nbsp;
 <a href="mailto:ivanmarrtin2703@gmail.com"><img height="32" src="https://img.shields.io/badge/Email-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<h3 style="display: inline-block; margin: 18px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">📊 Activity</h3>
+<h3 style="display: inline-block; margin: 10px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">📊 Activity</h3>
 
 <table align="center">
   <tr>
@@ -50,7 +51,7 @@
 
 <div align="center">
 
-<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💼 Work</h3>
+<h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💼 Work</h3>
 
 </div>
 
@@ -67,21 +68,21 @@
 
 <div align="center">
 
-<h3 style="display: inline-block; margin: 8px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">👤 About me</h3>
+<h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">👤 About me</h3>
 
-<p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
+<p style="max-width: 42rem; margin: 0 auto 10px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 I'm from <strong>Almería</strong> and I study <strong>DAM</strong>. Passionate about continuous learning and constant improvement in software development. I always look for new challenges that allow me to add value and grow professionally every day.
 </p>
 
-<p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
+<p style="max-width: 42rem; margin: 0 auto 10px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 Today I have fullstack apps on Cloudflare, Vercel and Supabase: personal finance, QR menus for hospitality, football analytics. I like shipping my ideas to production.
 </p>
 
-<p style="max-width: 42rem; margin: 0 auto 14px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
+<p style="max-width: 42rem; margin: 0 auto 10px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 Fullstack developer oriented toward continuous growth and product execution. Proven experience shipping real applications to production (finance, hospitality, sports analytics) with modern architectures based on Vercel, Cloudflare and Supabase.
 </p>
 
-<p style="max-width: 42rem; margin: 0 auto 18px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
+<p style="max-width: 42rem; margin: 0 auto 12px; text-align: left; line-height: 1.65; font-size: 0.98em; color: #C9D1D9;">
 In <strong>2027</strong> I'm looking for an <strong>Erasmus+</strong> internship. I want to learn in another environment, contribute what I already know, and come back with better judgment.
 </p>
 
