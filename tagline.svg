@@ -1,45 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="Building and shipping web and mobile apps">
-  <!-- Tagline without Erasmus. Base opacity=1 so text stays readable without SMIL; animation enhances on GitHub. -->
-  <text x="450" y="46" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">
-    <tspan fill="#E6EDF3" opacity="1">B<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">u<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.032s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.032s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">i<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.064s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.064s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">l<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.096s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.096s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">d<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.128s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.128s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">i<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.16s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.16s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">n<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.192s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.192s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">g<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.224s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.224s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.256s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.256s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">&amp;<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.288s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.288s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.32s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.32s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">s<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.352s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.352s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">h<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.384s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.384s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">i<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.416s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.416s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">p<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.448s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.448s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">p<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.48s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.48s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">i<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.512s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.512s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">n<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.544s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.544s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">g<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.576s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.576s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.608s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.608s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">w<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.64s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.64s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">e<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.672s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.672s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">b<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.704s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.704s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.736s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.736s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">&amp;<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.768s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.768s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.8s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.8s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">m<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.832s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.832s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">o<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.864s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.864s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">b<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.896s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.896s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">i<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.928s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.928s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">l<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.96s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.96s" fill="freeze"/></tspan>
-    <tspan fill="#3FB950" opacity="1">e<animate attributeName="opacity" values="0;1" dur="0.38s" begin="0.992s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="0.992s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1"> <animate attributeName="opacity" values="0;1" dur="0.38s" begin="1.024s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="1.024s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">a<animate attributeName="opacity" values="0;1" dur="0.38s" begin="1.056s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="1.056s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">p<animate attributeName="opacity" values="0;1" dur="0.38s" begin="1.088s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="1.088s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">p<animate attributeName="opacity" values="0;1" dur="0.38s" begin="1.12s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="1.12s" fill="freeze"/></tspan>
-    <tspan fill="#E6EDF3" opacity="1">s<animate attributeName="opacity" values="0;1" dur="0.38s" begin="1.152s" fill="freeze"/><animate attributeName="dy" values="10;0" dur="0.38s" begin="1.152s" fill="freeze"/></tspan>
-  </text>
-  <line x1="90" y1="60" x2="810" y2="60" stroke="#3FB950" stroke-width="2.75" stroke-linecap="round" opacity="1">
-    <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.65s" fill="freeze"/>
-  </line>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="34" viewBox="0 0 520 34" role="img" aria-label="Building and shipping web and mobile apps">
+  <!-- Compact subtitle under the name. Whole-line fade only (reliable spaces on GitHub). -->
+  <g opacity="1">
+    <animate attributeName="opacity" values="0;1" dur="0.65s" fill="freeze"/>
+    <text x="260" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#E6EDF3">
+      <tspan>Building &amp; shipping </tspan>
+      <tspan fill="#3FB950">web</tspan>
+      <tspan> &amp; </tspan>
+      <tspan fill="#3FB950">mobile</tspan>
+      <tspan> apps</tspan>
+    </text>
+  </g>
 </svg>
