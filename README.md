@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<!-- Typing-cursor tagline (compact subtitle). New file + cache-bust drops broken tagline.svg caches. -->
+<!-- Typing-cursor tagline (subtitle + Erasmus). Cache-bust refreshes after size/copy change. -->
 <p align="center" style="margin: -24px auto 10px;">
-  <img src="./typing.svg?v=1" alt="Building &amp; shipping web &amp; mobile apps" width="420" height="32" />
+  <img src="./typing.svg?v=2" alt="Building &amp; shipping web &amp; mobile apps · Erasmus+ Internship · 2027" width="720" height="34" />
 </p>
 
 <h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
