@@ -2,19 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<!-- HTML tagline: always readable (preview + GitHub). SVG accent animates on GitHub; never replaces the copy. -->
-<p align="center" style="margin: 12px auto 0; max-width: 780px; font-size: 1.65em; line-height: 1.25; font-weight: 700; letter-spacing: 0.02em; color: #E6EDF3;">
-  Building &amp; shipping
-  <span style="color: #3FB950;">web</span>
-  &amp;
-  <span style="color: #3FB950;">mobile</span>
-  apps
+<!-- HTML tagline: large type + text-width accent (no orphan bar). Always readable in preview + GitHub. -->
+<p align="center" style="margin: 4px auto 0;">
+  <span style="display: inline-block; max-width: 880px; font-size: 2.45em; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em; color: #E6EDF3; padding: 0 2px 12px; border-bottom: 3px solid #3FB950;">
+    Building &amp; shipping
+    <span style="color: #3FB950;">web</span>
+    &amp;
+    <span style="color: #3FB950;">mobile</span>
+    apps
+  </span>
 </p>
-<p align="center" style="margin: 8px auto 0; font-size: 0.72em; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: #8B949E;">
+<p align="center" style="margin: 14px auto 18px; font-size: 0.9em; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8B949E;">
   Erasmus+ Internship · 2027
-</p>
-<p align="center" style="margin: 2px auto 16px;">
-  <img src="./tagline.svg" alt="" width="420" height="18" />
 </p>
 
 <h3 style="display: inline-block; margin: 10px 0 4px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
