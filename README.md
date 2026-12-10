@@ -2,8 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<!-- HTML tagline: large type + text-width accent (no orphan bar). Always readable in preview + GitHub. -->
-<p align="center" style="margin: 4px auto 0;">
+<h2 align="center" style="margin: 4px auto 0;">
   <span style="display: inline-block; max-width: 880px; font-size: 2.45em; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em; color: #E6EDF3; padding: 0 2px 12px; border-bottom: 3px solid #3FB950;">
     Building &amp; shipping
     <span style="color: #3FB950;">web</span>
