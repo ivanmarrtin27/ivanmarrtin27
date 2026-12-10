@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=220&section=header&text=Iv%C3%A1n%20Mart%C3%ADn&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Fullstack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Almer%C3%ADa%20%F0%9F%87%AA%F0%9F%87%B8&descSize=18&descColor=C9D1D9&descAlignY=55" alt="Iván Martín — Fullstack • Mobile • Almería" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=220&section=header&text=Iv%C3%A1n%20Mart%C3%ADn&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Fullstack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Almer%C3%ADa%20%F0%9F%87%AA%F0%9F%87%B8&descSize=18&descColor=C9D1D9&descAlignY=55" alt="Iván Martín Molina — Fullstack • Mobile • Almería" width="100%" />
 
 <p style="margin: 8px auto 12px; max-width: 640px; font-size: 0.88em; line-height: 1.45; color: #8B949E;">Building &amp; shipping web and mobile apps · Erasmus+ Internship 2027</p>
 
