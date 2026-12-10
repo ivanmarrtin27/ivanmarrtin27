@@ -2,13 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<!-- HTML tagline (no SVG cache). Always visible on GitHub. -->
-<p align="center" style="margin: -28px 0 4px; font-family: Consolas, ui-monospace, SFMono-Regular, Menlo, Monaco, monospace; font-size: 1.45em; font-weight: 700; color: #E6EDF3; letter-spacing: 0.01em;">
-  Building &amp; shipping web &amp; mobile apps
-</p>
-<p align="center" style="margin: 0 0 14px; font-family: Consolas, ui-monospace, SFMono-Regular, Menlo, Monaco, monospace; font-size: 1.25em; font-weight: 600; color: #8B949E; letter-spacing: 0.02em;">
-  Erasmus+ Internship · 2027
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=100000&color=E6EDF3&center=true&vCenter=true&width=800&height=46&lines=Building+%26+shipping+web+%26+mobile+apps" alt="Building & shipping web & mobile apps" />
+<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=100000&color=3FB950&center=true&vCenter=true&width=650&height=38&lines=Erasmus%2B+Internship+%C2%B7+2027" alt="Erasmus+ Internship · 2027" />
 
 <h3 style="display: inline-block; margin: 4px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">💻 Technologies</h3>
 
