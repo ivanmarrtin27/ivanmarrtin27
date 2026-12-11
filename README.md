@@ -14,9 +14,7 @@
 
 <h3 style="display: inline-block; margin: 10px 0 2px; padding-bottom: 6px; border-bottom: 2px solid #3FB950; font-size: 1.05em; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D1D9;">🔗 Contact</h3>
 
-<a href="https://github.com/ivanmarrtin27"><img height="32" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/iv%C3%A1n-mart%C3%ADn-molina"><img height="32" src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/iv%C3%A1n-mart%C3%ADn-molina"><img height="32" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
 <a href="https://ivanmarrtin27.github.io/Portfolio/"><img height="32" src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
 &nbsp;
