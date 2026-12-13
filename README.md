@@ -45,7 +45,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Houdini Analytics](https://github.com/ivanmarrtin27/Houdini-Analytics-v1.1)** · [Demo](https://houdini-analytics.pages.dev) | Football predictions (Poisson): matches, tips, auth and Premium | JS · Cloudflare · D1 · PWA |
+| **[Houdini Analytics](https://github.com/ivanmarrtin27/Houdini-Analytics-v1.1)** · [Demo](https://houdini-analytics.pages.dev) | Football predictions: matches, tips, auth and Premium | JS · Cloudflare · D1 · PWA |
 | **[ControlaTusFinanzas](https://github.com/ivanmarrtin27/ControlaTusFinanzas)** · [Demo](https://controlatusfinanzas.vercel.app) | Personal finance: accounts, budgets, reports and backup | React · TypeScript · Supabase |
 | **[Gestor Cartas QR](https://github.com/ivanmarrtin27/Gestor-Cartas-QR)** · [Demo](https://mi-carta.pages.dev/?bar=lo-gueno) | Multi-tenant digital menus via QR | Cloudflare Pages · D1 · JS |
 | **[Portfolio](https://github.com/ivanmarrtin27/Portfolio)** · [Demo](https://ivanmarrtin27.github.io/Portfolio/) | DAM portfolio with admin panel | JS · Cloudflare Pages |
