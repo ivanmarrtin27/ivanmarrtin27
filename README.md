@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3FB950&height=200&section=header&text=Iv%C3%A1n%20Mart%C3%ADn%20Molina&fontSize=50&fontColor=ffffff&fontAlignY=36" alt="Iván Martín Molina" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=100000&color=E6EDF3&center=true&vCenter=true&width=800&height=46&lines=Building+%26+shipping+web+%26+mobile+apps" alt="Building & shipping web & mobile apps" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=100000&color=E6EDF3&center=true&vCenter=true&width=800&height=46&lines=Building+%7C%7C+Shipping+web+%7C%7C+Mobile+apps" alt="Building || Shipping web || Mobile apps" />
 <br />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=100000&color=3FB950&center=true&vCenter=true&width=650&height=38&lines=Erasmus%2B+Internship+%C2%B7+2027" alt="Erasmus+ Internship · 2027" />
 
